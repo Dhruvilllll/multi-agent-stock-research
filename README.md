@@ -196,7 +196,7 @@ requests>=2.31.0
 
 ## ☁️ HuggingFace Spaces — A Note
 
-> We spent considerable effort trying to deploy this on HuggingFace Spaces as a live demo.
+> I spent considerable effort trying to deploy this on HuggingFace Spaces as a live demo.
 > The app itself works flawlessly — but **Yahoo Finance actively blocks shared cloud server IPs**
 > that HuggingFace uses, causing yfinance data fetches to fail. This is a known limitation
 > of yfinance on any shared cloud hosting (HF Spaces, Colab, etc.) and is not a bug in this
@@ -222,7 +222,4 @@ Pull requests are welcome! Some ideas:
 This tool is for **informational and educational purposes only**. It does not constitute financial advice. Always consult a SEBI-registered investment advisor before making investment decisions. Past performance is not indicative of future results.
 
 ---
-
-<div align="center">
-Built with ❤️ using Python · yfinance · Ollama · Gradio
 </div>
