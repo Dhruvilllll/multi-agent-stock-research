@@ -42,7 +42,7 @@ You type a ticker like `TCS` or `HDFCBANK, ICICIBANK` — and within minutes you
           ┌─────────────────────┼─────────────────────┐
           │                     │                     │
    ┌──────▼──────┐       ┌──────▼──────┐      ┌──────▼──────┐
-   │ 🔍 Research  │       │ 📊 Analysis  │      │ ✍️ Writing   │
+   │   Research  │       │   Analysis  │      │   Writing   │
    │   Agent     │  ───► │   Agent     │ ───► │   Agent     │
    │             │       │             │      │             │
    │  yfinance   │       │ Python Stats│      │  Ollama LLM │
